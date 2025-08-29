@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Page data</title>
+</head>
+<body>
+    <header>
+        <%- include("../views/Includes/navbar.ejs"); %>
+    </header>
+
+    <div class="h-auto pt-10 pb-10 flex flex-col justify-center items-center text-black bg-zinc-100 dark:bg-zinc-900/40">
+        <h1>Data of database</h1>
+        <div class="mt-10 mb-10 h-auto flex gap-10 justify-center flex-wrap">
+            <% info.forEach(infos => { %>
+                <div class="flex flex-col w-90 h-[20%] bg-zinc-900">
+                    <img src="/<%- infos.url_banner %>" alt="">
+                </div>
+            <% }) %>
+        </div>
+    </div>
+</body>
+</html>
